@@ -10,7 +10,7 @@
   {
     "id": 2,
     "name": "Mega Venusaur",
-    "dex": 10033,
+    "dex": 3,
     "type1": "Grass",
     "type2": "Poison",
     "tier": "A"
@@ -26,7 +26,7 @@
   {
     "id": 4,
     "name": "Mega Charizard X",
-    "dex": 10034,
+    "dex": 6,
     "type1": "Fire",
     "type2": "Dragon",
     "tier": "B"
@@ -34,7 +34,7 @@
   {
     "id": 5,
     "name": "Mega Charizard Y",
-    "dex": 10035,
+    "dex": 6,
     "type1": "Fire",
     "type2": "Flying",
     "tier": "S"
@@ -50,7 +50,7 @@
   {
     "id": 7,
     "name": "Mega Blastoise",
-    "dex": 10036,
+    "dex": 9,
     "type1": "Water",
     "type2": null,
     "tier": "B"
@@ -66,7 +66,7 @@
   {
     "id": 9,
     "name": "Mega Beedrill",
-    "dex": 10090,
+    "dex": 15,
     "type1": "Bug",
     "type2": "Poison",
     "tier": "B"
@@ -82,7 +82,7 @@
   {
     "id": 11,
     "name": "Mega Pidgeot",
-    "dex": 10073,
+    "dex": 18,
     "type1": "Normal",
     "type2": "Flying",
     "tier": "C"
@@ -130,7 +130,7 @@
   {
     "id": 17,
     "name": "Alolan Raichu",
-    "dex": 10100,
+    "dex": 26,
     "type1": "Electric",
     "type2": "Psychic",
     "tier": "C"
@@ -162,7 +162,7 @@
   {
     "id": 21,
     "name": "Alolan Ninetales",
-    "dex": 10104,
+    "dex": 38,
     "type1": "Ice",
     "type2": "Fairy",
     "tier": "A"
@@ -194,7 +194,7 @@
   {
     "id": 25,
     "name": "Alolan Persian",
-    "dex": 10108,
+    "dex": 53,
     "type1": "Dark",
     "type2": null,
     "tier": "C"
@@ -210,7 +210,7 @@
   {
     "id": 27,
     "name": "Hisuian Arcanine",
-    "dex": 10230,
+    "dex": 59,
     "type1": "Fire",
     "type2": "Rock",
     "tier": "B"
@@ -226,7 +226,7 @@
   {
     "id": 29,
     "name": "Mega Alakazam",
-    "dex": 10037,
+    "dex": 65,
     "type1": "Psychic",
     "type2": null,
     "tier": "C"
@@ -266,7 +266,7 @@
   {
     "id": 34,
     "name": "Mega Slowbro",
-    "dex": 10071,
+    "dex": 80,
     "type1": "Water",
     "type2": "Psychic",
     "tier": "D"
@@ -274,7 +274,7 @@
   {
     "id": 35,
     "name": "Galarian Slowbro",
-    "dex": 10165,
+    "dex": 80,
     "type1": "Poison",
     "type2": "Psychic",
     "tier": "C"
@@ -298,7 +298,7 @@
   {
     "id": 38,
     "name": "Mega Gengar",
-    "dex": 10038,
+    "dex": 94,
     "type1": "Ghost",
     "type2": "Poison",
     "tier": "S"
@@ -314,7 +314,7 @@
   {
     "id": 40,
     "name": "Mega Kangaskhan",
-    "dex": 10039,
+    "dex": 115,
     "type1": "Normal",
     "type2": null,
     "tier": "S"
@@ -354,7 +354,7 @@
   {
     "id": 45,
     "name": "Mega Pinsir",
-    "dex": 10040,
+    "dex": 127,
     "type1": "Bug",
     "type2": "Flying",
     "tier": "C"
@@ -370,7 +370,7 @@
   {
     "id": 47,
     "name": "Paldean Tauros",
-    "dex": 10250,
+    "dex": 128,
     "type1": "Fighting",
     "type2": null,
     "tier": "B"
@@ -386,7 +386,7 @@
   {
     "id": 49,
     "name": "Mega Gyarados",
-    "dex": 10041,
+    "dex": 130,
     "type1": "Water",
     "type2": "Dark",
     "tier": "B"
@@ -434,7 +434,7 @@
   {
     "id": 55,
     "name": "Mega Aerodactyl",
-    "dex": 10042,
+    "dex": 142,
     "type1": "Rock",
     "type2": "Flying",
     "tier": "D"
@@ -490,7 +490,7 @@
   {
     "id": 62,
     "name": "Hisuian Typhlosion",
-    "dex": 10233,
+    "dex": 157,
     "type1": "Fire",
     "type2": "Ghost",
     "tier": "C"
@@ -530,7 +530,7 @@
   {
     "id": 67,
     "name": "Mega Ampharos",
-    "dex": 10045,
+    "dex": 181,
     "type1": "Electric",
     "type2": "Dragon",
     "tier": "D"
@@ -578,7 +578,7 @@
   {
     "id": 73,
     "name": "Galarian Slowking",
-    "dex": 10172,
+    "dex": 199,
     "type1": "Poison",
     "type2": "Psychic",
     "tier": "C"
@@ -602,7 +602,7 @@
   {
     "id": 76,
     "name": "Mega Steelix",
-    "dex": 10072,
+    "dex": 208,
     "type1": "Steel",
     "type2": "Ground",
     "tier": "C"
@@ -626,7 +626,7 @@
   {
     "id": 79,
     "name": "Mega Scizor",
-    "dex": 10046,
+    "dex": 212,
     "type1": "Bug",
     "type2": "Steel",
     "tier": "D"
@@ -642,7 +642,7 @@
   {
     "id": 81,
     "name": "Mega Heracross",
-    "dex": 10047,
+    "dex": 214,
     "type1": "Bug",
     "type2": "Fighting",
     "tier": "C"
@@ -674,7 +674,7 @@
   {
     "id": 85,
     "name": "Mega Houndoom",
-    "dex": 10048,
+    "dex": 229,
     "type1": "Dark",
     "type2": "Fire",
     "tier": "C"
@@ -690,7 +690,7 @@
   {
     "id": 87,
     "name": "Mega Tyranitar",
-    "dex": 10049,
+    "dex": 248,
     "type1": "Rock",
     "type2": "Dark",
     "tier": "A"
@@ -706,7 +706,7 @@
   {
     "id": 89,
     "name": "Mega Sceptile",
-    "dex": 10065,
+    "dex": 254,
     "type1": "Grass",
     "type2": "Dragon",
     "tier": "C"
@@ -722,7 +722,7 @@
   {
     "id": 91,
     "name": "Mega Blaziken",
-    "dex": 10050,
+    "dex": 257,
     "type1": "Fire",
     "type2": "Fighting",
     "tier": "B"
@@ -738,7 +738,7 @@
   {
     "id": 93,
     "name": "Mega Swampert",
-    "dex": 10064,
+    "dex": 260,
     "type1": "Water",
     "type2": "Ground",
     "tier": "B"
@@ -762,7 +762,7 @@
   {
     "id": 96,
     "name": "Mega Gardevoir",
-    "dex": 10051,
+    "dex": 282,
     "type1": "Psychic",
     "type2": "Fairy",
     "tier": "A"
@@ -778,7 +778,7 @@
   {
     "id": 98,
     "name": "Mega Sableye",
-    "dex": 10066,
+    "dex": 302,
     "type1": "Dark",
     "type2": "Ghost",
     "tier": "C"
@@ -794,7 +794,7 @@
   {
     "id": 100,
     "name": "Mega Mawile",
-    "dex": 10052,
+    "dex": 303,
     "type1": "Steel",
     "type2": "Fairy",
     "tier": "S"
@@ -810,7 +810,7 @@
   {
     "id": 102,
     "name": "Mega Aggron",
-    "dex": 10053,
+    "dex": 306,
     "type1": "Steel",
     "type2": null,
     "tier": "D"
@@ -826,7 +826,7 @@
   {
     "id": 104,
     "name": "Mega Medicham",
-    "dex": 10054,
+    "dex": 308,
     "type1": "Fighting",
     "type2": "Psychic",
     "tier": "B"
@@ -842,7 +842,7 @@
   {
     "id": 106,
     "name": "Mega Manectric",
-    "dex": 10055,
+    "dex": 310,
     "type1": "Electric",
     "type2": null,
     "tier": "B"
@@ -866,7 +866,1969 @@
   {
     "id": 109,
     "name": "Mega Sharpedo",
-    "dex": 10070,
+    "dex": 319,
     "type1": "Water",
     "type2": "Dark",
     "tier": "C"
+  },
+  {
+    "id": 110,
+    "name": "Camerupt",
+    "dex": 323,
+    "type1": "Fire",
+    "type2": "Ground",
+    "tier": "C"
+  },
+  {
+    "id": 111,
+    "name": "Mega Camerupt",
+    "dex": 323,
+    "type1": "Fire",
+    "type2": "Ground",
+    "tier": "B"
+  },
+  {
+    "id": 112,
+    "name": "Torkoal",
+    "dex": 324,
+    "type1": "Fire",
+    "type2": null,
+    "tier": "S"
+  },
+  {
+    "id": 113,
+    "name": "Grumpig",
+    "dex": 326,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 114,
+    "name": "Flygon",
+    "dex": 330,
+    "type1": "Ground",
+    "type2": "Dragon",
+    "tier": "D"
+  },
+  {
+    "id": 115,
+    "name": "Altaria",
+    "dex": 334,
+    "type1": "Dragon",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 116,
+    "name": "Mega Altaria",
+    "dex": 334,
+    "type1": "Dragon",
+    "type2": "Fairy",
+    "tier": "D"
+  },
+  {
+    "id": 117,
+    "name": "Zangoose",
+    "dex": 335,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 118,
+    "name": "Seviper",
+    "dex": 336,
+    "type1": "Poison",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 119,
+    "name": "Milotic",
+    "dex": 350,
+    "type1": "Water",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 120,
+    "name": "Castform",
+    "dex": 351,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 121,
+    "name": "Kecleon",
+    "dex": 352,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 122,
+    "name": "Banette",
+    "dex": 354,
+    "type1": "Ghost",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 123,
+    "name": "Mega Banette",
+    "dex": 354,
+    "type1": "Ghost",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 124,
+    "name": "Chimecho",
+    "dex": 358,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 125,
+    "name": "Mega Chimecho",
+    "dex": 358,
+    "type1": "Psychic",
+    "type2": "Steel",
+    "tier": "C"
+  },
+  {
+    "id": 126,
+    "name": "Absol",
+    "dex": 359,
+    "type1": "Dark",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 127,
+    "name": "Mega Absol",
+    "dex": 359,
+    "type1": "Dark",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 128,
+    "name": "Mega Absol Z",
+    "dex": 359,
+    "type1": "Dark",
+    "type2": "Ghost",
+    "tier": "B"
+  },
+  {
+    "id": 129,
+    "name": "Glalie",
+    "dex": 362,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 130,
+    "name": "Mega Glalie",
+    "dex": 362,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 131,
+    "name": "Salamence",
+    "dex": 373,
+    "type1": "Dragon",
+    "type2": "Flying",
+    "tier": "B"
+  },
+  {
+    "id": 132,
+    "name": "Mega Salamence",
+    "dex": 373,
+    "type1": "Dragon",
+    "type2": "Flying",
+    "tier": "S"
+  },
+  {
+    "id": 133,
+    "name": "Metagross",
+    "dex": 376,
+    "type1": "Steel",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 134,
+    "name": "Mega Metagross",
+    "dex": 376,
+    "type1": "Steel",
+    "type2": "Psychic",
+    "tier": "S"
+  },
+  {
+    "id": 135,
+    "name": "Regirock",
+    "dex": 377,
+    "type1": "Rock",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 136,
+    "name": "Regice",
+    "dex": 378,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 137,
+    "name": "Registeel",
+    "dex": 379,
+    "type1": "Steel",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 138,
+    "name": "Latias",
+    "dex": 380,
+    "type1": "Dragon",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 139,
+    "name": "Mega Latias",
+    "dex": 380,
+    "type1": "Dragon",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 140,
+    "name": "Latios",
+    "dex": 381,
+    "type1": "Dragon",
+    "type2": "Psychic",
+    "tier": "A"
+  },
+  {
+    "id": 141,
+    "name": "Mega Latios",
+    "dex": 381,
+    "type1": "Dragon",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 142,
+    "name": "Torterra",
+    "dex": 389,
+    "type1": "Grass",
+    "type2": "Ground",
+    "tier": "C"
+  },
+  {
+    "id": 143,
+    "name": "Infernape",
+    "dex": 392,
+    "type1": "Fire",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 144,
+    "name": "Empoleon",
+    "dex": 395,
+    "type1": "Water",
+    "type2": "Steel",
+    "tier": "C"
+  },
+  {
+    "id": 145,
+    "name": "Staraptor",
+    "dex": 398,
+    "type1": "Normal",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 146,
+    "name": "Mega Staraptor",
+    "dex": 398,
+    "type1": "Fighting",
+    "type2": "Flying",
+    "tier": "B"
+  },
+  {
+    "id": 147,
+    "name": "Luxray",
+    "dex": 405,
+    "type1": "Electric",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 148,
+    "name": "Roserade",
+    "dex": 407,
+    "type1": "Grass",
+    "type2": "Poison",
+    "tier": "D"
+  },
+  {
+    "id": 149,
+    "name": "Rampardos",
+    "dex": 409,
+    "type1": "Rock",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 150,
+    "name": "Bastiodon",
+    "dex": 411,
+    "type1": "Rock",
+    "type2": "Steel",
+    "tier": "D"
+  },
+  {
+    "id": 151,
+    "name": "Lopunny",
+    "dex": 428,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 152,
+    "name": "Mega Lopunny",
+    "dex": 428,
+    "type1": "Normal",
+    "type2": "Fighting",
+    "tier": "D"
+  },
+  {
+    "id": 153,
+    "name": "Spiritomb",
+    "dex": 442,
+    "type1": "Ghost",
+    "type2": "Dark",
+    "tier": "C"
+  },
+  {
+    "id": 154,
+    "name": "Garchomp",
+    "dex": 445,
+    "type1": "Dragon",
+    "type2": "Ground",
+    "tier": "A"
+  },
+  {
+    "id": 155,
+    "name": "Mega Garchomp",
+    "dex": 445,
+    "type1": "Dragon",
+    "type2": "Ground",
+    "tier": "A"
+  },
+  {
+    "id": 156,
+    "name": "Mega Garchomp Z",
+    "dex": 445,
+    "type1": "Dragon",
+    "type2": null,
+    "tier": "A"
+  },
+  {
+    "id": 157,
+    "name": "Lucario",
+    "dex": 448,
+    "type1": "Fighting",
+    "type2": "Steel",
+    "tier": "C"
+  },
+  {
+    "id": 158,
+    "name": "Mega Lucario",
+    "dex": 448,
+    "type1": "Fighting",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 159,
+    "name": "Mega Lucario Z",
+    "dex": 448,
+    "type1": "Fighting",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 160,
+    "name": "Hippowdon",
+    "dex": 450,
+    "type1": "Ground",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 161,
+    "name": "Toxicroak",
+    "dex": 454,
+    "type1": "Poison",
+    "type2": "Fighting",
+    "tier": "D"
+  },
+  {
+    "id": 162,
+    "name": "Abomasnow",
+    "dex": 460,
+    "type1": "Grass",
+    "type2": "Ice",
+    "tier": "C"
+  },
+  {
+    "id": 163,
+    "name": "Mega Abomasnow",
+    "dex": 460,
+    "type1": "Grass",
+    "type2": "Ice",
+    "tier": "C"
+  },
+  {
+    "id": 164,
+    "name": "Weavile",
+    "dex": 461,
+    "type1": "Dark",
+    "type2": "Ice",
+    "tier": "C"
+  },
+  {
+    "id": 165,
+    "name": "Rhyperior",
+    "dex": 464,
+    "type1": "Ground",
+    "type2": "Rock",
+    "tier": "C"
+  },
+  {
+    "id": 166,
+    "name": "Leafeon",
+    "dex": 470,
+    "type1": "Grass",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 167,
+    "name": "Glaceon",
+    "dex": 471,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 168,
+    "name": "Gliscor",
+    "dex": 472,
+    "type1": "Ground",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 169,
+    "name": "Mamoswine",
+    "dex": 473,
+    "type1": "Ice",
+    "type2": "Ground",
+    "tier": "C"
+  },
+  {
+    "id": 170,
+    "name": "Porygon-Z",
+    "dex": 474,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 171,
+    "name": "Gallade",
+    "dex": 475,
+    "type1": "Psychic",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 172,
+    "name": "Mega Gallade",
+    "dex": 475,
+    "type1": "Psychic",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 173,
+    "name": "Froslass",
+    "dex": 478,
+    "type1": "Ice",
+    "type2": "Ghost",
+    "tier": "A"
+  },
+  {
+    "id": 174,
+    "name": "Mega Froslass",
+    "dex": 478,
+    "type1": "Ice",
+    "type2": "Ghost",
+    "tier": "A"
+  },
+  {
+    "id": 175,
+    "name": "Rotom",
+    "dex": 479,
+    "type1": "Electric",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 176,
+    "name": "Heatran",
+    "dex": 485,
+    "type1": "Fire",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 177,
+    "name": "Mega Heatran",
+    "dex": 485,
+    "type1": "Fire",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 178,
+    "name": "Regigigas",
+    "dex": 486,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 179,
+    "name": "Serperior",
+    "dex": 497,
+    "type1": "Grass",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 180,
+    "name": "Emboar",
+    "dex": 500,
+    "type1": "Fire",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 181,
+    "name": "Mega Emboar",
+    "dex": 500,
+    "type1": "Fire",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 182,
+    "name": "Samurott",
+    "dex": 503,
+    "type1": "Water",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 183,
+    "name": "Hisuian Samurott",
+    "dex": 503,
+    "type1": "Water",
+    "type2": "Dark",
+    "tier": "C"
+  },
+  {
+    "id": 184,
+    "name": "Watchog",
+    "dex": 505,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 185,
+    "name": "Liepard",
+    "dex": 510,
+    "type1": "Dark",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 186,
+    "name": "Simisage",
+    "dex": 512,
+    "type1": "Grass",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 187,
+    "name": "Simisear",
+    "dex": 514,
+    "type1": "Fire",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 188,
+    "name": "Simipour",
+    "dex": 516,
+    "type1": "Water",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 189,
+    "name": "Musharna",
+    "dex": 518,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 190,
+    "name": "Excadrill",
+    "dex": 530,
+    "type1": "Ground",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 191,
+    "name": "Mega Excadrill",
+    "dex": 530,
+    "type1": "Ground",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 192,
+    "name": "Audino",
+    "dex": 531,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 193,
+    "name": "Mega Audino",
+    "dex": 531,
+    "type1": "Normal",
+    "type2": "Fairy",
+    "tier": "C"
+  },
+  {
+    "id": 194,
+    "name": "Conkeldurr",
+    "dex": 534,
+    "type1": "Fighting",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 195,
+    "name": "Scolipede",
+    "dex": 545,
+    "type1": "Bug",
+    "type2": "Poison",
+    "tier": "D"
+  },
+  {
+    "id": 196,
+    "name": "Mega Scolipede",
+    "dex": 545,
+    "type1": "Bug",
+    "type2": "Poison",
+    "tier": "C"
+  },
+  {
+    "id": 197,
+    "name": "Whimsicott",
+    "dex": 547,
+    "type1": "Grass",
+    "type2": "Fairy",
+    "tier": "S"
+  },
+  {
+    "id": 198,
+    "name": "Krookodile",
+    "dex": 553,
+    "type1": "Ground",
+    "type2": "Dark",
+    "tier": "C"
+  },
+  {
+    "id": 199,
+    "name": "Scrafty",
+    "dex": 560,
+    "type1": "Dark",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 200,
+    "name": "Mega Scrafty",
+    "dex": 560,
+    "type1": "Dark",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 201,
+    "name": "Cofagrigus",
+    "dex": 563,
+    "type1": "Ghost",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 202,
+    "name": "Garbodor",
+    "dex": 569,
+    "type1": "Poison",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 203,
+    "name": "Zoroark",
+    "dex": 571,
+    "type1": "Dark",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 204,
+    "name": "Hisuian Zoroark",
+    "dex": 571,
+    "type1": "Normal",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 205,
+    "name": "Reuniclus",
+    "dex": 579,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 206,
+    "name": "Vanilluxe",
+    "dex": 584,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 207,
+    "name": "Emolga",
+    "dex": 587,
+    "type1": "Electric",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 208,
+    "name": "Eelektross",
+    "dex": 604,
+    "type1": "Electric",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 209,
+    "name": "Mega Eelektross",
+    "dex": 604,
+    "type1": "Electric",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 210,
+    "name": "Chandelure",
+    "dex": 609,
+    "type1": "Ghost",
+    "type2": "Fire",
+    "tier": "C"
+  },
+  {
+    "id": 211,
+    "name": "Mega Chandelure",
+    "dex": 609,
+    "type1": "Ghost",
+    "type2": "Fire",
+    "tier": "C"
+  },
+  {
+    "id": 212,
+    "name": "Beartic",
+    "dex": 614,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 213,
+    "name": "Cryogonal",
+    "dex": 615,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 214,
+    "name": "Stunfisk",
+    "dex": 618,
+    "type1": "Ground",
+    "type2": "Electric",
+    "tier": "C"
+  },
+  {
+    "id": 215,
+    "name": "Galarian Stunfisk",
+    "dex": 618,
+    "type1": "Ground",
+    "type2": "Steel",
+    "tier": "C"
+  },
+  {
+    "id": 216,
+    "name": "Golurk",
+    "dex": 623,
+    "type1": "Ground",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 217,
+    "name": "Mega Golurk",
+    "dex": 623,
+    "type1": "Ground",
+    "type2": "Ghost",
+    "tier": "D"
+  },
+  {
+    "id": 218,
+    "name": "Hydreigon",
+    "dex": 635,
+    "type1": "Dark",
+    "type2": "Dragon",
+    "tier": "A"
+  },
+  {
+    "id": 219,
+    "name": "Volcarona",
+    "dex": 637,
+    "type1": "Bug",
+    "type2": "Fire",
+    "tier": "A"
+  },
+  {
+    "id": 220,
+    "name": "Cobalion",
+    "dex": 638,
+    "type1": "Steel",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 221,
+    "name": "Terrakion",
+    "dex": 639,
+    "type1": "Rock",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 222,
+    "name": "Virizion",
+    "dex": 640,
+    "type1": "Grass",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 223,
+    "name": "Chesnaught",
+    "dex": 652,
+    "type1": "Grass",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 224,
+    "name": "Mega Chesnaught",
+    "dex": 652,
+    "type1": "Grass",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 225,
+    "name": "Delphox",
+    "dex": 655,
+    "type1": "Fire",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 226,
+    "name": "Mega Delphox",
+    "dex": 655,
+    "type1": "Fire",
+    "type2": "Psychic",
+    "tier": "A"
+  },
+  {
+    "id": 227,
+    "name": "Greninja",
+    "dex": 658,
+    "type1": "Water",
+    "type2": "Dark",
+    "tier": "A"
+  },
+  {
+    "id": 228,
+    "name": "Greninja (Battle Bond)",
+    "dex": 658,
+    "type1": "Water",
+    "type2": "Dark",
+    "tier": "B"
+  },
+  {
+    "id": 229,
+    "name": "Mega Greninja",
+    "dex": 658,
+    "type1": "Water",
+    "type2": "Dark",
+    "tier": "A"
+  },
+  {
+    "id": 230,
+    "name": "Diggersby",
+    "dex": 660,
+    "type1": "Normal",
+    "type2": "Ground",
+    "tier": "C"
+  },
+  {
+    "id": 231,
+    "name": "Talonflame",
+    "dex": 663,
+    "type1": "Fire",
+    "type2": "Flying",
+    "tier": "B"
+  },
+  {
+    "id": 232,
+    "name": "Vivillon",
+    "dex": 666,
+    "type1": "Bug",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 233,
+    "name": "Pyroar",
+    "dex": 668,
+    "type1": "Fire",
+    "type2": "Normal",
+    "tier": "D"
+  },
+  {
+    "id": 234,
+    "name": "Mega Pyroar",
+    "dex": 668,
+    "type1": "Fire",
+    "type2": "Normal",
+    "tier": "C"
+  },
+  {
+    "id": 235,
+    "name": "Floette",
+    "dex": 670,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 236,
+    "name": "Mega Floette",
+    "dex": 670,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "S"
+  },
+  {
+    "id": 237,
+    "name": "Florges",
+    "dex": 671,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 238,
+    "name": "Gogoat",
+    "dex": 673,
+    "type1": "Grass",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 239,
+    "name": "Pangoro",
+    "dex": 675,
+    "type1": "Fighting",
+    "type2": "Dark",
+    "tier": "D"
+  },
+  {
+    "id": 240,
+    "name": "Furfrou",
+    "dex": 676,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 241,
+    "name": "Meowstic",
+    "dex": 678,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 242,
+    "name": "Mega Meowstic",
+    "dex": 678,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 243,
+    "name": "Aegislash",
+    "dex": 681,
+    "type1": "Steel",
+    "type2": "Ghost",
+    "tier": "A"
+  },
+  {
+    "id": 244,
+    "name": "Aromatisse",
+    "dex": 683,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 245,
+    "name": "Slurpuff",
+    "dex": 685,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 246,
+    "name": "Malamar",
+    "dex": 687,
+    "type1": "Dark",
+    "type2": "Psychic",
+    "tier": "D"
+  },
+  {
+    "id": 247,
+    "name": "Mega Malamar",
+    "dex": 687,
+    "type1": "Dark",
+    "type2": "Psychic",
+    "tier": "C"
+  },
+  {
+    "id": 248,
+    "name": "Barbaracle",
+    "dex": 689,
+    "type1": "Rock",
+    "type2": "Water",
+    "tier": "D"
+  },
+  {
+    "id": 249,
+    "name": "Mega Barbaracle",
+    "dex": 689,
+    "type1": "Rock",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 250,
+    "name": "Dragalge",
+    "dex": 691,
+    "type1": "Poison",
+    "type2": "Dragon",
+    "tier": "C"
+  },
+  {
+    "id": 251,
+    "name": "Mega Dragalge",
+    "dex": 691,
+    "type1": "Poison",
+    "type2": "Dragon",
+    "tier": "B"
+  },
+  {
+    "id": 252,
+    "name": "Clawitzer",
+    "dex": 693,
+    "type1": "Water",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 253,
+    "name": "Heliolisk",
+    "dex": 695,
+    "type1": "Electric",
+    "type2": "Normal",
+    "tier": "D"
+  },
+  {
+    "id": 254,
+    "name": "Tyrantrum",
+    "dex": 697,
+    "type1": "Rock",
+    "type2": "Dragon",
+    "tier": "C"
+  },
+  {
+    "id": 255,
+    "name": "Aurorus",
+    "dex": 699,
+    "type1": "Rock",
+    "type2": "Ice",
+    "tier": "C"
+  },
+  {
+    "id": 256,
+    "name": "Sylveon",
+    "dex": 700,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 257,
+    "name": "Hawlucha",
+    "dex": 701,
+    "type1": "Fighting",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 258,
+    "name": "Mega Hawlucha",
+    "dex": 701,
+    "type1": "Fighting",
+    "type2": "Flying",
+    "tier": "A"
+  },
+  {
+    "id": 259,
+    "name": "Dedenne",
+    "dex": 702,
+    "type1": "Electric",
+    "type2": "Fairy",
+    "tier": "D"
+  },
+  {
+    "id": 260,
+    "name": "Goodra",
+    "dex": 706,
+    "type1": "Dragon",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 261,
+    "name": "Hisuian Goodra",
+    "dex": 706,
+    "type1": "Dragon",
+    "type2": "Steel",
+    "tier": "C"
+  },
+  {
+    "id": 262,
+    "name": "Klefki",
+    "dex": 707,
+    "type1": "Steel",
+    "type2": "Fairy",
+    "tier": "C"
+  },
+  {
+    "id": 263,
+    "name": "Trevenant",
+    "dex": 709,
+    "type1": "Ghost",
+    "type2": "Grass",
+    "tier": "C"
+  },
+  {
+    "id": 264,
+    "name": "Gourgeist",
+    "dex": 711,
+    "type1": "Ghost",
+    "type2": "Grass",
+    "tier": "C"
+  },
+  {
+    "id": 265,
+    "name": "Avalugg",
+    "dex": 713,
+    "type1": "Ice",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 266,
+    "name": "Hisuian Avalugg",
+    "dex": 713,
+    "type1": "Ice",
+    "type2": "Rock",
+    "tier": "D"
+  },
+  {
+    "id": 267,
+    "name": "Noivern",
+    "dex": 715,
+    "type1": "Flying",
+    "type2": "Dragon",
+    "tier": "C"
+  },
+  {
+    "id": 268,
+    "name": "Decidueye",
+    "dex": 724,
+    "type1": "Grass",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 269,
+    "name": "Hisuian Decidueye",
+    "dex": 724,
+    "type1": "Grass",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 270,
+    "name": "Incineroar",
+    "dex": 727,
+    "type1": "Fire",
+    "type2": "Dark",
+    "tier": "S"
+  },
+  {
+    "id": 271,
+    "name": "Primarina",
+    "dex": 730,
+    "type1": "Water",
+    "type2": "Fairy",
+    "tier": "A"
+  },
+  {
+    "id": 272,
+    "name": "Toucannon",
+    "dex": 733,
+    "type1": "Normal",
+    "type2": "Flying",
+    "tier": "C"
+  },
+  {
+    "id": 273,
+    "name": "Crabominable",
+    "dex": 740,
+    "type1": "Fighting",
+    "type2": "Ice",
+    "tier": "C"
+  },
+  {
+    "id": 274,
+    "name": "Mega Crabominable",
+    "dex": 740,
+    "type1": "Fighting",
+    "type2": "Ice",
+    "tier": "C"
+  },
+  {
+    "id": 275,
+    "name": "Lycanroc",
+    "dex": 745,
+    "type1": "Rock",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 276,
+    "name": "Toxapex",
+    "dex": 748,
+    "type1": "Poison",
+    "type2": "Water",
+    "tier": "C"
+  },
+  {
+    "id": 277,
+    "name": "Mudsdale",
+    "dex": 750,
+    "type1": "Ground",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 278,
+    "name": "Araquanid",
+    "dex": 752,
+    "type1": "Water",
+    "type2": "Bug",
+    "tier": "B"
+  },
+  {
+    "id": 279,
+    "name": "Salazzle",
+    "dex": 758,
+    "type1": "Poison",
+    "type2": "Fire",
+    "tier": "D"
+  },
+  {
+    "id": 280,
+    "name": "Tsareena",
+    "dex": 763,
+    "type1": "Grass",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 281,
+    "name": "Oranguru",
+    "dex": 765,
+    "type1": "Normal",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 282,
+    "name": "Passimian",
+    "dex": 766,
+    "type1": "Fighting",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 283,
+    "name": "Golisopod",
+    "dex": 768,
+    "type1": "Bug",
+    "type2": "Water",
+    "tier": "D"
+  },
+  {
+    "id": 284,
+    "name": "Mega Golisopod",
+    "dex": 768,
+    "type1": "Bug",
+    "type2": "Steel",
+    "tier": "B"
+  },
+  {
+    "id": 285,
+    "name": "Mimikyu",
+    "dex": 778,
+    "type1": "Ghost",
+    "type2": "Fairy",
+    "tier": "A"
+  },
+  {
+    "id": 286,
+    "name": "Drampa",
+    "dex": 780,
+    "type1": "Normal",
+    "type2": "Dragon",
+    "tier": "C"
+  },
+  {
+    "id": 287,
+    "name": "Mega Drampa",
+    "dex": 780,
+    "type1": "Normal",
+    "type2": "Dragon",
+    "tier": "B"
+  },
+  {
+    "id": 288,
+    "name": "Kommo-o",
+    "dex": 784,
+    "type1": "Dragon",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 289,
+    "name": "Rillaboom",
+    "dex": 812,
+    "type1": "Grass",
+    "type2": null,
+    "tier": "S"
+  },
+  {
+    "id": 290,
+    "name": "Cinderace",
+    "dex": 815,
+    "type1": "Fire",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 291,
+    "name": "Inteleon",
+    "dex": 818,
+    "type1": "Water",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 292,
+    "name": "Corviknight",
+    "dex": 823,
+    "type1": "Flying",
+    "type2": "Steel",
+    "tier": "A"
+  },
+  {
+    "id": 293,
+    "name": "Thievul",
+    "dex": 828,
+    "type1": "Dark",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 294,
+    "name": "Flapple",
+    "dex": 841,
+    "type1": "Grass",
+    "type2": "Dragon",
+    "tier": "D"
+  },
+  {
+    "id": 295,
+    "name": "Appletun",
+    "dex": 842,
+    "type1": "Grass",
+    "type2": "Dragon",
+    "tier": "C"
+  },
+  {
+    "id": 296,
+    "name": "Sandaconda",
+    "dex": 844,
+    "type1": "Ground",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 297,
+    "name": "Toxtricity",
+    "dex": 849,
+    "type1": "Electric",
+    "type2": "Poison",
+    "tier": "C"
+  },
+  {
+    "id": 298,
+    "name": "Grapploct",
+    "dex": 853,
+    "type1": "Fighting",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 299,
+    "name": "Polteageist",
+    "dex": 855,
+    "type1": "Ghost",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 300,
+    "name": "Hatterene",
+    "dex": 858,
+    "type1": "Psychic",
+    "type2": "Fairy",
+    "tier": "A"
+  },
+  {
+    "id": 301,
+    "name": "Grimmsnarl",
+    "dex": 861,
+    "type1": "Dark",
+    "type2": "Fairy",
+    "tier": "S"
+  },
+  {
+    "id": 302,
+    "name": "Perrserker",
+    "dex": 863,
+    "type1": "Steel",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 303,
+    "name": "Sirfetch'd",
+    "dex": 865,
+    "type1": "Fighting",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 304,
+    "name": "Mr. Rime",
+    "dex": 866,
+    "type1": "Ice",
+    "type2": "Psychic",
+    "tier": "C"
+  },
+  {
+    "id": 305,
+    "name": "Runerigus",
+    "dex": 867,
+    "type1": "Ground",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 306,
+    "name": "Alcremie",
+    "dex": 869,
+    "type1": "Fairy",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 307,
+    "name": "Falinks",
+    "dex": 870,
+    "type1": "Fighting",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 308,
+    "name": "Mega Falinks",
+    "dex": 870,
+    "type1": "Fighting",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 309,
+    "name": "Pincurchin",
+    "dex": 871,
+    "type1": "Electric",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 310,
+    "name": "Indeedee",
+    "dex": 876,
+    "type1": "Psychic",
+    "type2": "Normal",
+    "tier": "S"
+  },
+  {
+    "id": 311,
+    "name": "Morpeko",
+    "dex": 877,
+    "type1": "Electric",
+    "type2": "Dark",
+    "tier": "C"
+  },
+  {
+    "id": 312,
+    "name": "Dragapult",
+    "dex": 887,
+    "type1": "Dragon",
+    "type2": "Ghost",
+    "tier": "S"
+  },
+  {
+    "id": 313,
+    "name": "Regieleki",
+    "dex": 894,
+    "type1": "Electric",
+    "type2": null,
+    "tier": "A"
+  },
+  {
+    "id": 314,
+    "name": "Regidrago",
+    "dex": 895,
+    "type1": "Dragon",
+    "type2": null,
+    "tier": "A"
+  },
+  {
+    "id": 315,
+    "name": "Wyrdeer",
+    "dex": 899,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 316,
+    "name": "Kleavor",
+    "dex": 900,
+    "type1": "Bug",
+    "type2": "Rock",
+    "tier": "C"
+  },
+  {
+    "id": 317,
+    "name": "Basculegion",
+    "dex": 902,
+    "type1": "Water",
+    "type2": "Ghost",
+    "tier": "S"
+  },
+  {
+    "id": 318,
+    "name": "Sneasler",
+    "dex": 903,
+    "type1": "Fighting",
+    "type2": "Poison",
+    "tier": "S"
+  },
+  {
+    "id": 319,
+    "name": "Overqwil",
+    "dex": 904,
+    "type1": "Dark",
+    "type2": "Poison",
+    "tier": "B"
+  },
+  {
+    "id": 320,
+    "name": "Meowscarada",
+    "dex": 908,
+    "type1": "Grass",
+    "type2": "Dark",
+    "tier": "A"
+  },
+  {
+    "id": 321,
+    "name": "Skeledirge",
+    "dex": 911,
+    "type1": "Fire",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 322,
+    "name": "Quaquaval",
+    "dex": 914,
+    "type1": "Water",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 323,
+    "name": "Pawmot",
+    "dex": 923,
+    "type1": "Electric",
+    "type2": "Fighting",
+    "tier": "C"
+  },
+  {
+    "id": 324,
+    "name": "Maushold",
+    "dex": 925,
+    "type1": "Normal",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 325,
+    "name": "Arboliva",
+    "dex": 930,
+    "type1": "Grass",
+    "type2": "Normal",
+    "tier": "C"
+  },
+  {
+    "id": 326,
+    "name": "Squawkabilly",
+    "dex": 931,
+    "type1": "Normal",
+    "type2": "Flying",
+    "tier": "D"
+  },
+  {
+    "id": 327,
+    "name": "Garganacl",
+    "dex": 934,
+    "type1": "Rock",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 328,
+    "name": "Armarouge",
+    "dex": 936,
+    "type1": "Fire",
+    "type2": "Psychic",
+    "tier": "B"
+  },
+  {
+    "id": 329,
+    "name": "Ceruledge",
+    "dex": 937,
+    "type1": "Fire",
+    "type2": "Ghost",
+    "tier": "C"
+  },
+  {
+    "id": 330,
+    "name": "Bellibolt",
+    "dex": 939,
+    "type1": "Electric",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 331,
+    "name": "Mabosstiff",
+    "dex": 943,
+    "type1": "Dark",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 332,
+    "name": "Grafaiai",
+    "dex": 945,
+    "type1": "Poison",
+    "type2": "Normal",
+    "tier": "C"
+  },
+  {
+    "id": 333,
+    "name": "Scovillain",
+    "dex": 952,
+    "type1": "Grass",
+    "type2": "Fire",
+    "tier": "C"
+  },
+  {
+    "id": 334,
+    "name": "Mega Scovillain",
+    "dex": 952,
+    "type1": "Grass",
+    "type2": "Fire",
+    "tier": "D"
+  },
+  {
+    "id": 335,
+    "name": "Espathra",
+    "dex": 956,
+    "type1": "Psychic",
+    "type2": null,
+    "tier": "D"
+  },
+  {
+    "id": 336,
+    "name": "Tinkaton",
+    "dex": 959,
+    "type1": "Fairy",
+    "type2": "Steel",
+    "tier": "C"
+  },
+  {
+    "id": 337,
+    "name": "Palafin",
+    "dex": 964,
+    "type1": "Water",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 338,
+    "name": "Orthworm",
+    "dex": 968,
+    "type1": "Steel",
+    "type2": null,
+    "tier": "C"
+  },
+  {
+    "id": 339,
+    "name": "Glimmora",
+    "dex": 970,
+    "type1": "Rock",
+    "type2": "Poison",
+    "tier": "B"
+  },
+  {
+    "id": 340,
+    "name": "Mega Glimmora",
+    "dex": 970,
+    "type1": "Rock",
+    "type2": "Poison",
+    "tier": "B"
+  },
+  {
+    "id": 341,
+    "name": "Houndstone",
+    "dex": 972,
+    "type1": "Ghost",
+    "type2": null,
+    "tier": "B"
+  },
+  {
+    "id": 342,
+    "name": "Flamigo",
+    "dex": 973,
+    "type1": "Flying",
+    "type2": "Fighting",
+    "tier": "B"
+  },
+  {
+    "id": 343,
+    "name": "Dondozo",
+    "dex": 977,
+    "type1": "Water",
+    "type2": null,
+    "tier": "S"
+  },
+  {
+    "id": 344,
+    "name": "Tatsugiri",
+    "dex": 978,
+    "type1": "Dragon",
+    "type2": "Water",
+    "tier": "S"
+  },
+  {
+    "id": 345,
+    "name": "Mega Tatsugiri",
+    "dex": 978,
+    "type1": "Dragon",
+    "type2": "Water",
+    "tier": "A"
+  },
+  {
+    "id": 346,
+    "name": "Annihilape",
+    "dex": 979,
+    "type1": "Fighting",
+    "type2": "Ghost",
+    "tier": "S"
+  },
+  {
+    "id": 347,
+    "name": "Farigiraf",
+    "dex": 981,
+    "type1": "Normal",
+    "type2": "Psychic",
+    "tier": "S"
+  },
+  {
+    "id": 348,
+    "name": "Kingambit",
+    "dex": 983,
+    "type1": "Dark",
+    "type2": "Steel",
+    "tier": "S"
+  },
+  {
+    "id": 349,
+    "name": "Baxcalibur",
+    "dex": 998,
+    "type1": "Dragon",
+    "type2": "Ice",
+    "tier": "A"
+  },
+  {
+    "id": 350,
+    "name": "Mega Baxcalibur",
+    "dex": 998,
+    "type1": "Dragon",
+    "type2": "Ice",
+    "tier": "A"
+  },
+  {
+    "id": 351,
+    "name": "Gholdengo",
+    "dex": 1000,
+    "type1": "Steel",
+    "type2": "Ghost",
+    "tier": "S"
+  },
+  {
+    "id": 352,
+    "name": "Sinistcha",
+    "dex": 1013,
+    "type1": "Grass",
+    "type2": "Ghost",
+    "tier": "S"
+  },
+  {
+    "id": 353,
+    "name": "Archaludon",
+    "dex": 1018,
+    "type1": "Steel",
+    "type2": "Dragon",
+    "tier": "S"
+  },
+  {
+    "id": 354,
+    "name": "Hydrapple",
+    "dex": 1019,
+    "type1": "Grass",
+    "type2": "Dragon",
+    "tier": "B"
+  }
+]
